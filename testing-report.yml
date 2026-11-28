@@ -15,7 +15,7 @@
     Сброс примененных фильтров
   status: pass
 
-- summaty: |
+- summary: |
     Просмотр подробной информации о товаре
   status: pass
 
@@ -23,7 +23,7 @@
     Добавление товара в корзину
   status: pass
 
--summary: |
+- summary: |
     Просмотр пустой корзины
   status: pass
 
